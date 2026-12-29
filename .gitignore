@@ -2,3 +2,6 @@
 .venv/
 __pycache__/
 *.pyc
+test_practice.py
+practice_pydantic.py
+py.py
